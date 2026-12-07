@@ -1,5 +1,30 @@
 # Changelog
 
+## [4.2.0](https://github.com/rolehippie/minio/compare/v4.1.0...v4.2.0) (2026-12-07)
+
+* automated release update [skip ci] ([6083560](https://github.com/rolehippie/minio/commit/6083560d5efb54d7efa378ca93a9d75f520aa523))
+* automated release update [skip ci] ([ee2f447](https://github.com/rolehippie/minio/commit/ee2f44772a82fd4a8c2d999225edccb552a82475))
+* automated release update [skip ci] ([e0dabf2](https://github.com/rolehippie/minio/commit/e0dabf2eb08ed4363701ba94de8f387d6ad78490))
+* automated release update [skip ci] ([9dbea7d](https://github.com/rolehippie/minio/commit/9dbea7d82fb90d592af667a7e02861fe41651398))
+* automated release update [skip ci] ([dec3539](https://github.com/rolehippie/minio/commit/dec3539a85ebb93eacc143a58c20d1ef1c0af542))
+* automated release update [skip ci] ([c4a415e](https://github.com/rolehippie/minio/commit/c4a415ed6cb8e5ccb12b0ffb44fbff8c372207ae))
+* automated release update [skip ci] ([9d71780](https://github.com/rolehippie/minio/commit/9d7178032d63c711be16341d2df3e855fe90a85f))
+* automated release update [skip ci] ([5c75ced](https://github.com/rolehippie/minio/commit/5c75ced465bafa1e6f4947a813e60126e4b2c01c))
+* automated release update [skip ci] ([1f8ba7a](https://github.com/rolehippie/minio/commit/1f8ba7a355139a340077a7ee83921a084fb57d06))
+* automated release update [skip ci] ([e27827f](https://github.com/rolehippie/minio/commit/e27827f9d29f2fb5d2ace7fee01290b5ecb0f2f6))
+* automated release update [skip ci] ([3b3caac](https://github.com/rolehippie/minio/commit/3b3caac8e4a32ac67732ccc2261b0615a30efe37))
+* automated release update [skip ci] ([a80348e](https://github.com/rolehippie/minio/commit/a80348eb5ac483ace75a518708e180fc952367c8))
+
+### Features
+
+* extend arch detection list to all available values ([7c191f5](https://github.com/rolehippie/minio/commit/7c191f5fb15d38c039799d9048e8e8607a312919))
+
+### Dependencies
+
+* **mise:** update dependency pipx:ansible-core to v2.21.4 ([#59](https://github.com/rolehippie/minio/issues/59)) ([2bce2a5](https://github.com/rolehippie/minio/commit/2bce2a524c2dd484e7ad83cf1b54f20c87678bca))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.2 ([22e5108](https://github.com/rolehippie/minio/commit/22e5108d7f59bc3ff4b485333a98733e67584448))
+* **mise:** update dependency prek to v0.5.3 ([6c1d82b](https://github.com/rolehippie/minio/commit/6c1d82b80915b556a912e943434a66059b16ed7a))
+
 ## [4.1.0](https://github.com/rolehippie/minio/compare/v4.0.0...v4.1.0) (2026-09-07)
 
 ### Dependencies
